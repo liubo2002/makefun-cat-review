@@ -11,12 +11,11 @@ voice is unmistakably feline; concrete home-office detail is
 named; and every word earns its place, with a closing line
 that lands.
 
-The review's grievance is a workplace double standard judged
-by feline standards: the owner types all day unchallenged,
-but the cat's own typing — walking on the warm keyboard —
-is treated as a problem. The keyboard is named, the
-hypocrisy is concrete, and the verdict lands on the quoted
-phrase.
+The review's grievance is a spending priority judged by
+feline standards: the owner bought a second monitor
+instead of a second breakfast. Both purchases are named
+concretely, the cat's accounting is unarguable, and the
+verdict lands on the dry closing note — priorities noted.
 """
 
 import os
@@ -25,8 +24,8 @@ import sys
 # One review, 1 to 130 characters: a cat's verdict on the
 # setup, closing on the rival that cannot purr.
 LINE = (
-    "One star. He types all day, but when I type by walking "
-    "on the keyboard, it's 'a problem'."
+    "One star: he bought a second monitor instead of a "
+    "second breakfast. Priorities noted."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
